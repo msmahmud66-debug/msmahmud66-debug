@@ -6,7 +6,7 @@ Building custom AI solutions, smart assistants, and modern web & software system
 - 🏢 **Agency:** MSM SoftTech IT @Bornomala
 - 📍 **Location:** Gazipur, Bangladesh
 - 🤖 **Focus:** Custom AI Assistants, Automation, Web & Software Development
-- 🌐 **Portfolio & Sites:** [WordPress](https://mahmud308-fbcgp.wordpress.com) • [Website](https://www.sultanrajmahmud.com) • [Webflow](https://webflow.com/@sultanmahmud)
+- 🌐 **Portfolio & Sites:** [WordPress](https://mahmud308-fbcgp.wordpress.com) • [Webflow](https://webflow.com/@sultanmahmud)
 - 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/sultanrajmahmud) • [YouTube](https://www.youtube.com/@MSMSoftTechITBornomala)
 
 ---
